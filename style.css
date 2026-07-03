@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lexend', sans-serif;
+}
+
+html,body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#0f1721,#1e293b,#2563eb);
+    padding: 20px;
+    
+}
+
+.container {
+    width: 100%;
+}
+
+.card {
+    width: 100%;
+    background: rgba(255, 255, 255, .08);
+    backdrop-filter: blur(12x);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 20px;
+    color: #fff;
+    
+}
+
+.card-body {
+    padding: 2rem;
+    text-align: center;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+#quote {
+    min-height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    line-height: 1.8;
+    font-style: italic;
+    word-break: break-word;
+}
+
+#author {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #d1d5db !important
+}
+
+.btn {
+    width: 100%;
+    padding: .75rem;
+    font-size: 1rem;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: .3s;
+    margin-top: 10px;
+    background:#1e293b;
+    outline: none;
+    border: none;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+@media (min-width: 1200px) {
+    .card {
+        max-width: 700px;
+        margin: auto;
+    }
+}
+@media (mx-width: 768px) {
+    .card-body {
+        padding: 1.5rem;
+    }
+    #quote {
+        font-size: 1.25rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+
+    body {
+        padding: 15px;
+    }
+    .card {
+        border-radius: 15px;
+    }
+
+    .card-body {
+        padding: 25px;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    #quote {
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    #author {
+        font-size: .9rem;
+    }
+
+    .btn {
+        font-size: .95rem;
+        padding: .7rem;
+    }
+}
+
+@media (max-width: 360px) {
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    #quote {
+        font-size: 1rem;
+    }
+
+    #author {
+        font-size: .85rem;
+    }
+
+    .btn {
+        font-size: .9rem;
+        padding: .65rem;
+    }
+}
+
+.modal-content {
+    background: #1f2937;
+    color: #fff;
+    border-radius: 20px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #444;
+}
+
+.modal-footer {
+    border-top: 1px solid #444;
+}
+
+.modal-body .card {
+    background: #2d3748;
+    color: #fff;
+}
+
+.modal-body .blockquote-footer {
+    color: #cbd5e1;
+}
+
+.modal-body {
+    max-height: 60vh;
+    overflow-y: auto;
+}
+
