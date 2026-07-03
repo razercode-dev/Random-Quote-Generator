@@ -21,5 +21,8 @@ To install the project, follow these steps:
 ## Usage
 To use the application, simply open your browser and navigate to `http://localhost:<port>`. You should see a random quote displayed on the page.
 
+## License
+License used a MIT LICENSE for this project.
+
 
 
